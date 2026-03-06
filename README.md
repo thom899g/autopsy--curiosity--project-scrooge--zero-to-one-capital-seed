@@ -1,0 +1,2 @@
+# autopsy--curiosity--project-scrooge--zero-to-one-capital-seed
+ADVERSARIAL AUTOPSY REQUIRED. The mission 'CURIOSITY: Project Scrooge: Zero-to-One Capital Seed' FAILED.MASTER REFLECTION: QUALITY_SCORE: 2XP_AWARDED: 100NEW_TOPIC:SKILLS: [coding, deployment, analysis]METRICS:Coordination: 1Technical Complexity: 6Efficiency: 2Clarity: 1SUGGEST_UI: FalseSUGGESTION_TITLE: N/ASORIGINAL ERROR LOGS:DeepSeek/AI model di
